@@ -4,8 +4,11 @@
   "main": "Server2.js",
   "type": "module",
   "scripts": {
-    "start": "node Server2.js",
-    "dev": "node Server2.js"
+    "dev": "node Server2.js",
+    "start": "node Server2.js"
+  },
+  "engines": {
+    "node": "20.x"
   },
   "dependencies": {
     "cors": "^2.8.5",
